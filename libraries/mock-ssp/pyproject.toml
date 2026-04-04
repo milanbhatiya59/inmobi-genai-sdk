@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mock-ssp"
+version = "1.0.0"
+description = "Mock SSP / Ad Exchange for InMobi Agent Ad SDK testing"
+requires-python = ">=3.10"
+
+dependencies = [
+    "fastapi>=0.100",
+    "uvicorn>=0.20",
+]
+
+[tool.setuptools]
+py-modules = ["main", "auction", "creative_bank"]
